@@ -1,21 +1,22 @@
 {
   "requests": 137,
-  "success_rate": 1.0,
-  "good_rate": 1.0,
+  "success_rate": 0.9927,
+  "good_rate": 0.9927,
   "ttft_ms": {
     "p50": 125.0,
     "p95": 172.0,
-    "p99": 234.0
+    "p99": 250.0
   },
   "tpot_ms": {
-    "p50": 8.55,
+    "p50": 8.58,
     "p95": 8.58
   },
   "status_codes": {
-    "200": 137
+    "200": 136,
+    "429": 1
   },
   "fallback_share": 0.0,
-  "mean_attempts": 1.0,
+  "mean_attempts": 0.993,
   "slo": {
     "ttft_p95_ms": 800.0,
     "availability": 0.99
@@ -25,9 +26,9 @@
   "meta": {
     "scenario": "baseline",
     "seed": 25,
-    "policy_sha256": "1757254269a92043c5609aa8823e7aaf587b346d21094fdb56dce0026a4ff488",
+    "policy_sha256": "edd5552a56e51e4e2a5d5ad158fddfebfb63b417a94093165d0912a9c2ee8e3f",
     "python": "3.12.16",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T15:05:57+0700"
+    "finished_at": "2026-12-11T15:58:07+0700"
   }
 }
