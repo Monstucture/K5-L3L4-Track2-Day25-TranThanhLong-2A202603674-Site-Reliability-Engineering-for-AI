@@ -1,6 +1,6 @@
 # Báo cáo Day 25: SRE cho dịch vụ LLM
 
-Họ tên: _(điền)_ · MSSV: _(điền)_ · Máy đo (CPU, số lõi, OS, Python): _(điền)_
+Họ tên: _Trần Thanh Long_ · MSSV: _2A202603674_ · Máy đo (CPU, số lõi, OS, Python): _Intel Ultra 9, 24 core, Windows 11, Python3.12.x_
 
 Mọi số liệu dẫn kèm đường dẫn tệp trong `results/`.
 
